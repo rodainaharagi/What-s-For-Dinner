@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --white: #FFFFFF;
+    --orange: #FE4825;
+    --background: #FFFBEA;
+    --navy: #101828;
+    --grey: #6a7282;
+}
+
+body {
+    background-color: var(--background);
+}
+
+/* nav */
+.navbar {
+    background-color: var(--white);
+    white-space: nowrap;
+}
+
+.logo h3 {
+    background-color: var(--orange);
+    padding: 7px 10px;
+    color: var(--white);
+    box-shadow: 2px 2px 2px lightgrey;
+}
+
+.brandname h1 {
+    color: var(--navy);
+}
+
+.brandname p,
+.cookingInfo p {
+    color: var(--grey);
+    font-size: 14px;
+}
+
+.navbar-nav img {
+    width: 100%;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--orange);
+}
+
+.navbar-nav i {
+    font-size: 20px;
+}
+
+.navbar-nav i:hover {
+    color: var(--orange);
+}
+
+/* meals */
+
+.meals {
+    background-color: var(--white);
+    box-shadow: 0px 0px 0.7px var(--orange);
+    height: 600px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-color: #f5ae90 #ffffff;
+    scrollbar-width: thin;
+
+}
+
+.rate {
+    top: 3%;
+    left: 5%;
+    background-color: var(--white);
+    padding: 5px 15px;
+}
+
+.cookingInfo {
+    bottom: 3%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--white);
+    white-space: nowrap;
+
+}
+
+.level {
+    font-size: 12px;
+    color: #008236;
+    background-color: #DBFCE6;
+    padding: 5px 15px;
+}
+
+.country {
+    font-size: 12px;
+    color: #1447e6;
+    background-color: #DAEAFE;
+    padding: 5px 15px;
+}
+
+.saveMeal h4 {
+    background-color: #FFEDD5;
+    color: var(--orange);
+    font-size: 16px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.saveMeal h4:hover {
+    background-color: #FFD6A8;
+}
+
+.mealName h2 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.mealName p {
+    font-size: 18px;
+    color: var(--grey);
+}
+
+.message {
+    background-color: #FEF2F2;
+    border-left: 5px solid #FB2C37;
+}
+
+.messageContent p {
+    font-size: 14px;
+    color: #e7000b;
+}
+
+.nav-tabs .nav-link:focus,
+.nav-tabs .nav-link:hover {
+    border-color: var(--white);
+}
+
+.nav-tabs,
+.nav-link {
+    border: none;
+    border-top-left-radius: 0 !important;
+    border-top-right-radius: 0 !important;
+}
+
+.nav-tabs .nav-item.show .nav-link,
+.nav-tabs .nav-link.active {
+    background-color: var(--white);
+    border-color: var(--white);
+}
+
+.nav-link.active {
+    color: var(--orange) !important;
+    border-bottom: 2px solid var(--orange) !important;
+}
+
+.nav-link {
+    color: var(--grey);
+}
+
+.nav-link:hover {
+    color: black;
+}
+
+.IngredientsContent {
+    background-color: var(--background);
+    width: 95%;
+    margin: auto;
+  
+
+}
+#ingredients,
+#instructions{
+     max-height: 350px;
+   overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-color: #f5ae90 #ffffff;
+    scrollbar-width: thin;
+}
+
+
+.IngredientsContent span {
+    background-color: var(--orange);
+    color: var(--white);
+    padding: 3px 7px;
+    font-size: 14px;
+}
+
+.IngredientsContent p,
+.InstructionsContent p,
+.tipsContent p {
+    color: #364153;
+}
+
+.InstructionsContent span {
+    background-color: var(--orange);
+    color: var(--white);
+    padding: 10px 15px;
+}
+
+.InstructionsContent p {
+    font-size: 18px;
+}
+
+.NutritionsContent {
+    background-color: #F9FAFB;
+    padding: 15px;
+
+}
+
+
+
+.NutritionsContent h5 {
+    font-size: 14px;
+    padding: 10px;
+}
+
+.NutritionsContent h4 {
+    color: var(--grey);
+
+}
+
+.tipsContent {
+    background-color: var(--background);
+    width: 95%;
+    margin: auto;
+    border-left: 5px solid #FFBA30;
+    padding: 12px;
+}
+
+.tipsContent span {
+    background-color: #E27123;
+    font-size: 10px;
+    padding: 5px;
+    color: var(--white);
+
+}
+
+.trybtn {
+    background: linear-gradient(to right,
+            #FF6528,
+            #E7001F);
+    color: var(--white);
+    padding: 15px 20px;
+    transition: transform 0.7s ease;
+
+}
+
+.trybtn i {
+    font-size: 12px;
+
+}
+
+.trybtn:hover {
+    color: var(--white);
+    transform: scale(1.1);
+}
